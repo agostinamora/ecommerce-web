@@ -1,7 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { time } from 'node:console';
 
-test.describe('Test de Usuarios', ()=>{
+test.describe('Test de Búsqueda', ()=>{
 
     test.beforeEach('Conexion a la web', async ({ page }) => {
         await page.goto('https://ecommerce-playground.lambdatest.io/');
